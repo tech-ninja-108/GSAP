@@ -92,7 +92,7 @@ export const projectss = [
     description:
       "A cinematic developer portfolio designed to combine personality, projects and interactive animations.",
     tech: ["HTML", "javascript", "css"],
-    link: "https://assignments-wheat.vercel.app/Day8-fintrack-pro/auth/index.html",
+    link: "https://assignments-fqjf.vercel.app/Day9-Productivity/#dashboard-section",
   },
 ];
 
